@@ -2,14 +2,8 @@
 
 import React, { useState } from "react";
 import "./PortfolioGrid.css";
-import {
-  ProfileInfo,
-  SkillGroup,
-  PortfolioItem,
-  profileInfo,
-  skillGroups,
-  portfolioItems,
-} from "../data/projects";
+import { PortfolioItem, portfolioItems, profileInfo, ProfileInfo, SkillGroup, skillGroups } from "@/data/projects";
+
 
 interface PortfolioGridProps {
   profile?: ProfileInfo;

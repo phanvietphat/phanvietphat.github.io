@@ -1,0 +1,26 @@
+{
+  "hero": {
+    "ctaProjects": "Xem dự án & trang đã tạo",
+    "ctaSkills": "Kỹ năng & Đang học"
+  },
+  "contact": {
+    "heading": "Thông tin liên lạc",
+    "sub": "Kết nối trực tiếp qua email, mạng xã hội hoặc số điện thoại.",
+    "copy": "Copy",
+    "copied": "Đã copy"
+  },
+  "skills": {
+    "sectionTitle": "Kỹ năng & Đang học",
+    "sectionHint": "Nền tảng đã dùng & định hướng mở rộng",
+    "cardSkills": "Kỹ năng",
+    "cardLearning": "Đang học",
+    "learningPill": "Đang trau dồi"
+  },
+  "projects": {
+    "sectionTitle": "Dự án & Trang đã tạo",
+    "count": "{count} mục",
+    "featured": "Nổi bật",
+    "openSite": "Mở trang",
+    "viewRepo": "Xem repo"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "hero": {
+    "ctaProjects": "View projects & sites",
+    "ctaSkills": "Skills & Learning"
+  },
+  "contact": {
+    "heading": "Contact",
+    "sub": "Reach out directly via email, social links, or phone.",
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "skills": {
+    "sectionTitle": "Skills & Learning",
+    "sectionHint": "Core stack & areas in progress",
+    "cardSkills": "Skills",
+    "cardLearning": "Learning",
+    "learningPill": "In progress"
+  },
+  "projects": {
+    "sectionTitle": "Projects & Built Sites",
+    "count": "{count} items",
+    "featured": "Featured",
+    "openSite": "Open site",
+    "viewRepo": "View repo"
+  }
+}
